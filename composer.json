@@ -1,0 +1,46 @@
+{
+    "name": "marayshi/asterisk-sdk",
+    "description": "Asterisk SDK to be used with Laravel using Asterisk ARI Rest API's",
+    "keywords": [
+        "marayshi", "asterisk", "voip", "ari", "ami", "voip-sdk"
+    ],
+    "homepage": "https://github.com/marayshi/asterisk-sdk.git",
+    "license": "MIT",
+    "type": "library",
+    "authors": [
+        {
+            "name": "mohammed alarayshi",
+            "email": "mobeelco@gmail.com",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^7.3|^8.0|^8.1|^8.2",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.0.1",
+        "nesbot/carbon": "^2.66",
+        "ratchet/pawl": "^0.4.1"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^7.0|^8.0|^9.0",
+        "vlucas/phpdotenv": "^5.3"
+    },
+    "autoload": {
+        "psr-4": {
+            "Marayshi\\Voip\\": "src"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Marayshi\\Voip\\Tests\\": "tests"
+        }
+    },
+    "scripts": {
+        "test": "vendor/bin/phpunit",
+        "test-coverage": "vendor/bin/phpunit --coverage-html coverage"
+
+    },
+    "config": {
+        "sort-packages": true
+    }
+}

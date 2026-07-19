@@ -1,0 +1,8 @@
+build
+docs
+vendor
+coverage
+tests/.env
+.idea
+/.idea
+/.phpunit.result.cache
